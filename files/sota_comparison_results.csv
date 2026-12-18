@@ -1,0 +1,4 @@
+Model,accuracy,macro_precision,macro_recall,macro_f1,f1_irony
+bert-base-cased,68.88 ± 1.84,68.11 ± 2.47,68.57 ± 2.77,68.01 ± 2.19,62.95 ± 3.92
+roberta-base,72.32 ± 0.38,71.13 ± 0.43,70.93 ± 0.72,70.97 ± 0.49,64.76 ± 1.39
+vinai/bertweet-base,83.38 ± 0.83,83.95 ± 0.57,85.38 ± 0.66,83.27 ± 0.81,81.94 ± 0.71
